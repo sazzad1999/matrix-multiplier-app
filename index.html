@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Matrix Multiplier</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Matrix Multiplier</h1>
+
+    <div class="matrix-inputs">
+      <textarea id="matrixA" placeholder="Enter Matrix A (e.g. 1,2\n3,4)"></textarea>
+      <textarea id="matrixB" placeholder="Enter Matrix B (e.g. 5,6\n7,8)"></textarea>
+    </div>
+
+    <button onclick="multiplyMatrices()">Multiply</button>
+
+    <div id="result">
+      <h2>Result:</h2>
+      <pre id="resultDisplay"></pre>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
